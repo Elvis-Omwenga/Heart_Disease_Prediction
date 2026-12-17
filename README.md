@@ -24,3 +24,16 @@ Inspected the dataset for missing observations using Pandas. Identified 4 missin
 - Created histograms with Kernel Density Estimation (KDE) curves to explore the distributions of five numerical features: age, resting blood pressure, serum cholesterol, maximum heart rate achieved, and ST depression ('oldpeak').
 - Used Seaborn and Matplotlib to generate and arrange visualisations in a subplot grid.
 - Inspected the distributions for skewness, spread, concentration of observations, and potential outliers.
+
+**Skewness and Outlier Analysis**
+
+- Calculated skewness for five numerical features using `scipy.stats.skew()`.
+- Identified positive skewness in resting blood pressure (0.706), serum cholesterol (1.136), and ST depression (1.270).
+- Identified negative skewness in age (-0.209) and maximum heart rate achieved (-0.537).
+- Applied the IQR method to detect potential outliers:
+  - Age: 0
+  - Resting blood pressure: 9
+  - Serum cholesterol: 5
+  - Maximum heart rate achieved: 1
+  - ST depression: 5
+- Retained the flagged observations for further investigation.
