@@ -9,3 +9,6 @@ Using the UCI Cleveland Heart Disease dataset, this project aims to predict the 
 - Converted the original target variable into a binary classification variable:
   - 0: No heart disease.
   - 1:  Presence of heart disease
+Tools
+
+Python, Pandas, NumPy, ucimlrepo.
