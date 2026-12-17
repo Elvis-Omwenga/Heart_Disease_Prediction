@@ -12,3 +12,6 @@ Using the UCI Cleveland Heart Disease dataset, this project aims to predict the 
 Tools
 
 Python, Pandas, NumPy, ucimlrepo.
+
+Missing value inspection and handling them appropriately.
+Inspected the dataset for missing observations using Pandas. Identified 4 missing values in ca and 2 in thal. Used Scikit-learn's SimpleImputer with the most frequent strategy to handle the missing categorical values.
