@@ -17,3 +17,10 @@ Python, Pandas, NumPy, ucimlrepo.
 **Missing value inspection and handling them appropriately**
 
 Inspected the dataset for missing observations using Pandas. Identified 4 missing values in ca and 2 in thal. Used Scikit-learn's SimpleImputer with the most frequent strategy to handle the missing categorical values.
+
+**Exploratory Data Analysis**
+
+- Examined the distribution of the target variable to understand the representation of patients with and without heart disease.
+- Created histograms with Kernel Density Estimation (KDE) curves to explore the distributions of five numerical features: age, resting blood pressure, serum cholesterol, maximum heart rate achieved, and ST depression ('oldpeak').
+- Used Seaborn and Matplotlib to generate and arrange visualisations in a subplot grid.
+- Inspected the distributions for skewness, spread, concentration of observations, and potential outliers.
