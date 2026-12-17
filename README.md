@@ -2,7 +2,7 @@
 Predicting heart disease using clinical and medical data through exploratory data analysis and machine learning classification models.
 
 Using the UCI Cleveland Heart Disease dataset, this project aims to predict the presence of heart disease based on patients' clinical and medical attributes.
-- I imported the Heart Disease dataset using Python and ucimlrepo.
+- Imported the Heart Disease dataset using Python and ucimlrepo.
 - Extracted the features and target variables.
 - Combined the features and target into a single pandas DataFrame.
 - Inspected the dataset structure, dimensions, and data types.
