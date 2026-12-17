@@ -37,3 +37,44 @@ Inspected the dataset for missing observations using Pandas. Identified 4 missin
   - Maximum heart rate achieved: 1
   - ST depression: 5
 - Retained the flagged observations for further investigation.
+
+**2. Classification I: Benchmark Scikit-learn Models**
+
+**Model Selection and Training**
+- Built two baseline classification models: Logistic Regression and Decision Tree.
+- Applied stratified 10-fold cross-validation to train and evaluate both models.
+
+**Evaluation Metrics**
+Evaluated model performance using five metrics:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- ROC-AUC
+
+**Cross-Validation Results**
+
+| Metric | Logistic Regression | Decision Tree |
+|---|---:|---:|
+| Accuracy | 0.835 | 0.689 |
+| Precision | 0.844 | 0.665 |
+| Recall | 0.791 | 0.676 |
+| F1-score | 0.814 | 0.664 |
+| ROC-AUC | 0.906 | 0.688 |
+
+*Values represent the mean scores across the 10 folds.*
+
+**Visualisation**
+- Extracted individual metric scores from each cross-validation fold.
+- Used boxplots to compare the distributions of the five evaluation metrics for both models.
+- Examined the median scores, variability, and potential outliers across folds.
+
+**Interpretation**
+- Logistic Regression outperformed Decision Tree across all five evaluation metrics.
+- Logistic Regression demonstrated more consistent performance across the cross-validation folds.
+- Decision Tree exhibited greater variability, suggesting sensitivity to different training and validation splits.
+- Logistic Regression achieved higher precision than recall, while Decision Tree had slightly higher recall than precision.
+- The results indicate a better overall balance of classification performance with Logistic Regression.
+
+**Conclusion**
+Logistic Regression was the stronger baseline classifier, achieving an average accuracy of **83.5%** and ROC-AUC of **0.906**, compared with **68.9%** and **0.688**, respectively, for Decision Tree.
